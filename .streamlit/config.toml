@@ -1,0 +1,13 @@
+# Tema base do Streamlit. O app ajusta cores do conteúdo customizado em
+# tempo de execução conforme o tema ativo (claro/escuro) via get_palette().
+# O usuário pode alternar entre claro e escuro no menu ☰ → Settings → Theme.
+
+[theme]
+base = "light"
+primaryColor = "#1d4ed8"
+font = "sans serif"
+baseRadius = "0.75rem"
+
+[server]
+# Recarrega o app automaticamente ao salvar os arquivos-fonte
+runOnSave = true
